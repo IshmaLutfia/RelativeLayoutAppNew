@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5F7"
+    android:padding="20dp">
+
+    <!-- JUDUL -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="LINEUP KONSER 2026"
+        android:textColor="#C2185B"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.1" />
+
+    <TextView
+        android:id="@+id/subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="5dp"
+        android:text="Klik Artis untuk Info Detail"
+        android:textColor="#E91E63"
+        android:textSize="14sp" />
+
+    <!-- BARIS 1: Headliners (Utama) -->
+    <TextView
+        android:id="@+id/btnJazz"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_below="@id/subtitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp"
+        android:background="#FCE4EC"
+        android:gravity="center"
+        android:text="TULUS"
+        android:textColor="#AD1457"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/btnPop"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/btnJazz"
+        android:layout_marginEnd="10dp"
+        android:layout_toStartOf="@id/btnJazz"
+        android:background="#FCE4EC"
+        android:gravity="center"
+        android:text="RAISA"
+        android:textColor="#AD1457" />
+
+    <TextView
+        android:id="@+id/btnRock"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/btnJazz"
+        android:layout_marginStart="10dp"
+        android:layout_toEndOf="@id/btnJazz"
+        android:background="#FCE4EC"
+        android:gravity="center"
+        android:text="HINDIA"
+        android:textColor="#AD1457" />
+
+    <!-- BARIS 2 -->
+    <TextView
+        android:id="@+id/txtBlues"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_below="@id/btnPop"
+        android:layout_marginTop="10dp"
+        android:layout_toStartOf="@id/btnJazz"
+        android:layout_marginEnd="-45dp"
+        android:background="#F8BBD0"
+        android:gravity="center"
+        android:text="PAMUNGKAS"
+        android:textColor="#880E4F" />
+
+    <TextView
+        android:id="@+id/txtCountry"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/txtBlues"
+        android:layout_toEndOf="@id/btnJazz"
+        android:layout_marginStart="-45dp"
+        android:background="#F8BBD0"
+        android:gravity="center"
+        android:text="NADIN"
+        android:textColor="#880E4F" />
+
+    <!-- BARIS 3 -->
+    <TextView
+        android:id="@+id/txtMetal"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_below="@id/txtBlues"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:background="#FCE4EC"
+        android:gravity="center"
+        android:text="ISYANA"
+        android:textColor="#AD1457" />
+
+    <TextView
+        android:id="@+id/txtEDM"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/txtMetal"
+        android:layout_marginEnd="10dp"
+        android:layout_toStartOf="@id/txtMetal"
+        android:background="#FCE4EC"
+        android:gravity="center"
+        android:text="KUNTO AJI"
+        android:textColor="#AD1457" />
+
+    <TextView
+        android:id="@+id/txtFolk"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/txtMetal"
+        android:layout_marginStart="10dp"
+        android:layout_toEndOf="@id/txtMetal"
+        android:background="#FCE4EC"
+        android:gravity="center"
+        android:text="FIERSA"
+        android:textColor="#AD1457" />
+
+    <!-- BARIS 4 -->
+    <TextView
+        android:id="@+id/txtPunk"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_below="@id/txtEDM"
+        android:layout_marginTop="10dp"
+        android:layout_toStartOf="@id/txtMetal"
+        android:layout_marginEnd="-45dp"
+        android:background="#F8BBD0"
+        android:gravity="center"
+        android:text="COLDIAC"
+        android:textColor="#880E4F" />
+
+    <TextView
+        android:id="@+id/txtReggae"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/txtPunk"
+        android:layout_toEndOf="@id/txtMetal"
+        android:layout_marginStart="-45dp"
+        android:background="#F8BBD0"
+        android:gravity="center"
+        android:text="FEAST"
+        android:textColor="#880E4F" />
+
+    <!-- BARIS 5 -->
+    <TextView
+        android:id="@+id/txtSoul"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_below="@id/txtPunk"
+        android:layout_toStartOf="@id/txtMetal"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="-45dp"
+        android:background="#F48FB1"
+        android:gravity="center"
+        android:text="REALITY CLUB"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/txtTechno"
+        android:layout_width="100dp"
+        android:layout_height="45dp"
+        android:layout_alignTop="@id/txtSoul"
+        android:layout_toEndOf="@id/txtMetal"
+        android:layout_marginStart="-45dp"
+        android:background="#F48FB1"
+        android:gravity="center"
+        android:text="JUICY LUICY"
+        android:textColor="#FFFFFF" />
+
+</RelativeLayout>
